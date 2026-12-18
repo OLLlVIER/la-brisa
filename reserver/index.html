@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Brisa Mirissa – Availability and prices</title>
+<style>
+html,body{margin:0;height:100%;background:#f0ebe3;font-family:"Source Sans 3","Helvetica Neue",Arial,sans-serif}
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#2f4b57;color:#fff;padding:0 14px;height:52px;box-sizing:border-box}
+.top a{color:#fff;text-decoration:none;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:13px;white-space:nowrap}
+.top .wa{border:1px solid rgba(255,255,255,.6);padding:7px 12px;border-radius:3px}
+iframe{display:block;width:100%;height:calc(100% - 52px);border:0;background:#fff}
+</style></head><body>
+<div class="top"><a href="../" id="back">&larr;&nbsp; La Brisa Mirissa</a><a class="wa" href="https://wa.me/94777904098">WhatsApp</a></div>
+<iframe id="bk" title="Booking" allow="payment"></iframe>
+<script>
+(()=>{const f=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+'/'+d.getFullYear();
+const a=new Date();a.setDate(a.getDate()+1);const b=new Date(a);b.setDate(b.getDate()+1);
+const q=new URLSearchParams(location.search);const lang=(q.get('lang')||'').slice(0,2);
+const t={fr:'Retour au site',de:'Zurück zur Website',es:'Volver al sitio',ru:'Назад на сайт',zh:'返回网站',hi:'वेबसाइट पर वापस'};
+if(t[lang])document.getElementById('back').innerHTML='&larr;&nbsp; '+t[lang];
+document.getElementById('bk').src='https://booking.smoobu.com/labrisamirissa?arrivalDate='+f(a)+'&departureDate='+f(b)+'&adults=2&children=0&loadForCurrentDate=true';})();
+</script>
+</body></html>
